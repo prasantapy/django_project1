@@ -1,0 +1,12 @@
+div{
+    background: red;
+    color: white;
+    font-size: large;
+    font-weight: bold;
+
+}
+div:hover{
+    color: red;
+    background-color: aquamarine;
+    cursor: pointer;
+}
